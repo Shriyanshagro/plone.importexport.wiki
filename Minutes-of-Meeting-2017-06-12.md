@@ -1,8 +1,7 @@
 # Participants
 
-Franco Pellegrini (Mentor)
-
-Shriyansh Agrawal (Student)
+* Franco Pellegrini (Mentor)
+* Shriyansh Agrawal (Student)
 
 # Meeting
 
