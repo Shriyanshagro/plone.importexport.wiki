@@ -63,7 +63,7 @@ During the course of development. I also developed unittests module for this add
 
 * Necessity of use of Adapters, Patterns and Interfaces in programming
 * Extended Python Programming Skills
-* Structure to write Unit test cases to cover each function individually
+* Structure to write Unit test cases to cover each unit functionality
 * Pep8 programming style
 
 ## Organisational details
