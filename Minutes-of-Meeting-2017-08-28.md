@@ -23,6 +23,7 @@ Franco will find what is the best way to deliver the work for Google.
 * Wrote unittests
 * Fixed some issues
 * Worked on restapi
+* Wrote Documentation
 
 
 # This week
