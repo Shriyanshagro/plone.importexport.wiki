@@ -25,7 +25,7 @@ This addon has a few [open issues](https://github.com/Shriyanshagro/plone.import
 These issue are already well addressed on the project repo. And are more to be raised and demands fix from Plone's [plone.restapi](https://github.com/plone/plone.restapi/) module
 
 ## Tests
-During the course of developement. I also developed tests module for this add-on.
+During the course of developement. I also developed tests module for this add-on, which has a significant(close to 100%) coverage of module
 
 ## Organisational details
 
