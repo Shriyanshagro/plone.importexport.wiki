@@ -70,7 +70,7 @@ During the course of development. I also developed unittests module for this add
 
 Links to minutes of meetings of weekly meetings and progress reports are at https://github.com/Shriyanshagro/plone.importexport/wiki
 
-A few conversations and challenges I faced during the course of project are under this forum: https://community.plone.org/t/content-import-and-export/3789?u=shriyanshagro
+A few conversations and challenges I faced during the course of project are on this forum: https://community.plone.org/t/content-import-and-export/3789?u=shriyanshagro
 
 ## What Now?
 I plan to contribute to Plone in my free time even after GSoC. Plone is already considered one of the best CMS. If more time and work is put in its development, it can achieve much greater heights.
