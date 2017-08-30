@@ -17,7 +17,7 @@ The orginal proposal of the project is [here](https://docs.google.com/document/d
 
 ### Pull Request
 
-I worked on a forked repository of collective/plone.importexport. And all my work is under a single PR: https://github.com/collective/plone.importexport/pull/1
+I worked on a forked repository of collective/plone.importexport. And all my work is under a single `merged  PR:` https://github.com/collective/plone.importexport/pull/1
 
 ### Tasks completed
 
